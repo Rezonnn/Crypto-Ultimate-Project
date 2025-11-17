@@ -1,0 +1,10 @@
+
+fastapi
+uvicorn[standard]
+httpx
+sqlalchemy>=2.0
+aiosqlite
+pydantic-settings
+python-jose[cryptography]
+passlib[bcrypt]
+pytest
